@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CDD4F8212C4C9EB900AD5A4A /* arabic_tenkey_keyboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD4F8202C4C9EB900AD5A4A /* arabic_tenkey_keyboardApp.swift */; };
+		CDD4F8232C4C9EB900AD5A4A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD4F8222C4C9EB900AD5A4A /* ContentView.swift */; };
+		CDD4F8252C4C9EB900AD5A4A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CDD4F8242C4C9EB900AD5A4A /* Assets.xcassets */; };
+		CDD4F8282C4C9EB900AD5A4A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CDD4F8272C4C9EB900AD5A4A /* Preview Assets.xcassets */; };
+		CDD4F8322C4C9EBA00AD5A4A /* arabic_tenkey_keyboardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD4F8312C4C9EBA00AD5A4A /* arabic_tenkey_keyboardTests.swift */; };
+		CDD4F83C2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD4F83B2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITests.swift */; };
+		CDD4F83E2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD4F83D2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CDD4F82E2C4C9EBA00AD5A4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CDD4F8152C4C9EB900AD5A4A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CDD4F81C2C4C9EB900AD5A4A;
+			remoteInfo = "arabic-tenkey-keyboard";
+		};
+		CDD4F8382C4C9EBA00AD5A4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CDD4F8152C4C9EB900AD5A4A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CDD4F81C2C4C9EB900AD5A4A;
+			remoteInfo = "arabic-tenkey-keyboard";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CDD4F81D2C4C9EB900AD5A4A /* arabic-tenkey-keyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "arabic-tenkey-keyboard.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDD4F8202C4C9EB900AD5A4A /* arabic_tenkey_keyboardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arabic_tenkey_keyboardApp.swift; sourceTree = "<group>"; };
+		CDD4F8222C4C9EB900AD5A4A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CDD4F8242C4C9EB900AD5A4A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CDD4F8272C4C9EB900AD5A4A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		CDD4F82D2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "arabic-tenkey-keyboardTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDD4F8312C4C9EBA00AD5A4A /* arabic_tenkey_keyboardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arabic_tenkey_keyboardTests.swift; sourceTree = "<group>"; };
+		CDD4F8372C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "arabic-tenkey-keyboardUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDD4F83B2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arabic_tenkey_keyboardUITests.swift; sourceTree = "<group>"; };
+		CDD4F83D2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arabic_tenkey_keyboardUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CDD4F81A2C4C9EB900AD5A4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F82A2C4C9EBA00AD5A4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F8342C4C9EBA00AD5A4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CDD4F8142C4C9EB900AD5A4A = {
+			isa = PBXGroup;
+			children = (
+				CDD4F81F2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */,
+				CDD4F8302C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests */,
+				CDD4F83A2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests */,
+				CDD4F81E2C4C9EB900AD5A4A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CDD4F81E2C4C9EB900AD5A4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CDD4F81D2C4C9EB900AD5A4A /* arabic-tenkey-keyboard.app */,
+				CDD4F82D2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests.xctest */,
+				CDD4F8372C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CDD4F81F2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				CDD4F8202C4C9EB900AD5A4A /* arabic_tenkey_keyboardApp.swift */,
+				CDD4F8222C4C9EB900AD5A4A /* ContentView.swift */,
+				CDD4F8242C4C9EB900AD5A4A /* Assets.xcassets */,
+				CDD4F8262C4C9EB900AD5A4A /* Preview Content */,
+			);
+			path = "arabic-tenkey-keyboard";
+			sourceTree = "<group>";
+		};
+		CDD4F8262C4C9EB900AD5A4A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				CDD4F8272C4C9EB900AD5A4A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		CDD4F8302C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests */ = {
+			isa = PBXGroup;
+			children = (
+				CDD4F8312C4C9EBA00AD5A4A /* arabic_tenkey_keyboardTests.swift */,
+			);
+			path = "arabic-tenkey-keyboardTests";
+			sourceTree = "<group>";
+		};
+		CDD4F83A2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests */ = {
+			isa = PBXGroup;
+			children = (
+				CDD4F83B2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITests.swift */,
+				CDD4F83D2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITestsLaunchTests.swift */,
+			);
+			path = "arabic-tenkey-keyboardUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CDD4F81C2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDD4F8412C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboard" */;
+			buildPhases = (
+				CDD4F8192C4C9EB900AD5A4A /* Sources */,
+				CDD4F81A2C4C9EB900AD5A4A /* Frameworks */,
+				CDD4F81B2C4C9EB900AD5A4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "arabic-tenkey-keyboard";
+			productName = "arabic-tenkey-keyboard";
+			productReference = CDD4F81D2C4C9EB900AD5A4A /* arabic-tenkey-keyboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CDD4F82C2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDD4F8442C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboardTests" */;
+			buildPhases = (
+				CDD4F8292C4C9EBA00AD5A4A /* Sources */,
+				CDD4F82A2C4C9EBA00AD5A4A /* Frameworks */,
+				CDD4F82B2C4C9EBA00AD5A4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDD4F82F2C4C9EBA00AD5A4A /* PBXTargetDependency */,
+			);
+			name = "arabic-tenkey-keyboardTests";
+			productName = "arabic-tenkey-keyboardTests";
+			productReference = CDD4F82D2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CDD4F8362C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDD4F8472C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboardUITests" */;
+			buildPhases = (
+				CDD4F8332C4C9EBA00AD5A4A /* Sources */,
+				CDD4F8342C4C9EBA00AD5A4A /* Frameworks */,
+				CDD4F8352C4C9EBA00AD5A4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDD4F8392C4C9EBA00AD5A4A /* PBXTargetDependency */,
+			);
+			name = "arabic-tenkey-keyboardUITests";
+			productName = "arabic-tenkey-keyboardUITests";
+			productReference = CDD4F8372C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CDD4F8152C4C9EB900AD5A4A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CDD4F81C2C4C9EB900AD5A4A = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					CDD4F82C2C4C9EBA00AD5A4A = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = CDD4F81C2C4C9EB900AD5A4A;
+					};
+					CDD4F8362C4C9EBA00AD5A4A = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = CDD4F81C2C4C9EB900AD5A4A;
+					};
+				};
+			};
+			buildConfigurationList = CDD4F8182C4C9EB900AD5A4A /* Build configuration list for PBXProject "arabic-tenkey-keyboard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CDD4F8142C4C9EB900AD5A4A;
+			productRefGroup = CDD4F81E2C4C9EB900AD5A4A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CDD4F81C2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */,
+				CDD4F82C2C4C9EBA00AD5A4A /* arabic-tenkey-keyboardTests */,
+				CDD4F8362C4C9EBA00AD5A4A /* arabic-tenkey-keyboardUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CDD4F81B2C4C9EB900AD5A4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDD4F8282C4C9EB900AD5A4A /* Preview Assets.xcassets in Resources */,
+				CDD4F8252C4C9EB900AD5A4A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F82B2C4C9EBA00AD5A4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F8352C4C9EBA00AD5A4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CDD4F8192C4C9EB900AD5A4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDD4F8232C4C9EB900AD5A4A /* ContentView.swift in Sources */,
+				CDD4F8212C4C9EB900AD5A4A /* arabic_tenkey_keyboardApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F8292C4C9EBA00AD5A4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDD4F8322C4C9EBA00AD5A4A /* arabic_tenkey_keyboardTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD4F8332C4C9EBA00AD5A4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDD4F83C2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITests.swift in Sources */,
+				CDD4F83E2C4C9EBA00AD5A4A /* arabic_tenkey_keyboardUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CDD4F82F2C4C9EBA00AD5A4A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CDD4F81C2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */;
+			targetProxy = CDD4F82E2C4C9EBA00AD5A4A /* PBXContainerItemProxy */;
+		};
+		CDD4F8392C4C9EBA00AD5A4A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CDD4F81C2C4C9EB900AD5A4A /* arabic-tenkey-keyboard */;
+			targetProxy = CDD4F8382C4C9EBA00AD5A4A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CDD4F83F2C4C9EBA00AD5A4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CDD4F8402C4C9EBA00AD5A4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CDD4F8422C4C9EBA00AD5A4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"arabic-tenkey-keyboard/Preview Content\"";
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CDD4F8432C4C9EBA00AD5A4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"arabic-tenkey-keyboard/Preview Content\"";
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CDD4F8452C4C9EBA00AD5A4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboardTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/arabic-tenkey-keyboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/arabic-tenkey-keyboard";
+			};
+			name = Debug;
+		};
+		CDD4F8462C4C9EBA00AD5A4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboardTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/arabic-tenkey-keyboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/arabic-tenkey-keyboard";
+			};
+			name = Release;
+		};
+		CDD4F8482C4C9EBA00AD5A4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboardUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "arabic-tenkey-keyboard";
+			};
+			name = Debug;
+		};
+		CDD4F8492C4C9EBA00AD5A4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LZ4FRRM8XV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ssalem.arabic-tenkey-keyboardUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "arabic-tenkey-keyboard";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CDD4F8182C4C9EB900AD5A4A /* Build configuration list for PBXProject "arabic-tenkey-keyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDD4F83F2C4C9EBA00AD5A4A /* Debug */,
+				CDD4F8402C4C9EBA00AD5A4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CDD4F8412C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDD4F8422C4C9EBA00AD5A4A /* Debug */,
+				CDD4F8432C4C9EBA00AD5A4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CDD4F8442C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDD4F8452C4C9EBA00AD5A4A /* Debug */,
+				CDD4F8462C4C9EBA00AD5A4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CDD4F8472C4C9EBA00AD5A4A /* Build configuration list for PBXNativeTarget "arabic-tenkey-keyboardUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDD4F8482C4C9EBA00AD5A4A /* Debug */,
+				CDD4F8492C4C9EBA00AD5A4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CDD4F8152C4C9EB900AD5A4A /* Project object */;
+}
